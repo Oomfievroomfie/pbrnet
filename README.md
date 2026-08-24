@@ -1,5 +1,7 @@
 # pbrnet
 
+training data: https://www.mediafire.com/file/ey2j4vzwqwb73cf/inputs.zip/file
+
 (AI slop -- made by claude webchat -- probably public domain under US law -- model trained only on public domain material)
 
 AI texture to PBR material converter/synthesizer.
