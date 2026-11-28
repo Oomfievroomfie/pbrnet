@@ -1,6 +1,6 @@
 # pbrnet
 
-Training data: https://mega.nz/file/AQ9UxCrA#01mDTIjI9ko4bxqLmmKBIHXQsLijnvP-nYsp0Vwzq_4
+Training data: https://mega.nz/file/wBs2WQLC#4g59dUIVLzj6LsK5VvAlvM7FF-TNu2QEbVyHS3L6GpE
 
 (AI slop -- made mostly by claude webchat -- probably public domain under US law -- model trained only on public domain material)
 
