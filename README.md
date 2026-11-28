@@ -2,7 +2,7 @@
 
 Training data: https://mega.nz/file/AQ9UxCrA#01mDTIjI9ko4bxqLmmKBIHXQsLijnvP-nYsp0Vwzq_4
 
-(AI slop -- made by claude webchat -- probably public domain under US law -- model trained only on public domain material)
+(AI slop -- made mostly by claude webchat -- probably public domain under US law -- model trained only on public domain material)
 
 AI texture to PBR material converter/synthesizer.
 
