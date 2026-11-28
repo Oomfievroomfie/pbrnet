@@ -1,6 +1,6 @@
 # pbrnet
 
-training data: https://www.mediafire.com/file/ey2j4vzwqwb73cf/inputs.zip/file
+Training data: https://mega.nz/file/AQ9UxCrA#01mDTIjI9ko4bxqLmmKBIHXQsLijnvP-nYsp0Vwzq_4
 
 (AI slop -- made by claude webchat -- probably public domain under US law -- model trained only on public domain material)
 
@@ -19,8 +19,6 @@ It's python but it uses uv so it's not as awful to use as most python programs.
 If you REALLY want, there's a fully in-browser no-server version you can test with, but note that it's meaningfully slower: https://oomfievroomfie.github.io/pbrnet/
 
 You can preview the generated textures with this tool here: https://oomfievroomfie.github.io/pbrnet/pbr_previewer.html
-
-Training data: https://mega.nz/file/AQ9UxCrA#01mDTIjI9ko4bxqLmmKBIHXQsLijnvP-nYsp0Vwzq_4
 
 For normals, use: https://github.com/HugoTini/DeepBump
 
